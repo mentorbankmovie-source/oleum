@@ -1,3 +1,9 @@
 node_modules
 out
 .env
+
+# Source media stays local (large files)
+public/*.mp4
+public/*.mov
+public/*.wav
+public/*.mp3
