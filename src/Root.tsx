@@ -1,14 +1,14 @@
 import React from "react";
 import { Composition } from "remotion";
-import { HelloWorld } from "./HelloWorld";
+import { Final, FPS, MAIN_FRAMES, OUTRO_FRAMES } from "./Final";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <Composition
-      id="HelloWorld"
-      component={HelloWorld}
-      durationInFrames={150}
-      fps={30}
+      id="Final"
+      component={Final}
+      durationInFrames={MAIN_FRAMES + OUTRO_FRAMES}
+      fps={FPS}
       width={1920}
       height={1080}
     />
